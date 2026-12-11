@@ -28,16 +28,6 @@ switch model
         veh1 = dididi_veh1;
         veh2 = dididi_veh2;
         model_type = 'double integrators';
-    case 'difdifdif'
-        veh0 = difdifdif_veh0;
-        veh1 = difdifdif_veh1;
-        veh2 = difdifdif_veh2;
-        model_type = 'double integrators with FOF';
-    case 'ststst'
-        veh0 = ststst_veh0;
-        veh1 = ststst_veh1;
-        veh2 = ststst_veh2;
-        model_type = 'single-track models';
 end
 
 %% CREATE POTENTIAL FIELD
@@ -124,8 +114,6 @@ ylabel('Coordinate $x$ [m]');
 ylim([x_min, x_max]);
 zlabel('Potential $U$');
 zlim([-inf, 1.1*eta]);
-
-% legend([v0, v1, v2], {'Leader', 'Follower 1', 'Follower 2'}, location='NorthEast', fontsize=14);
 
 if name_fig
     sgtitle(sprintf('\\textbf{Straight move: formation of %s with obstacle avoidance}', ...

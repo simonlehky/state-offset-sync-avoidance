@@ -30,18 +30,10 @@ if exist('dididi_time', 'var')
     plot(dididi_time, dididi_veh1_in(:,1), linewidth=2, linestyle=ls(1), color=blue);
 end
 hold on;
-if exist('difdifdif_time', 'var')
-    plot(difdifdif_time, difdifdif_veh1_in(:,1), linewidth=2, linestyle=ls(2), color=orange);
-end
-if exist('ststst_time', 'var')
-    plot(ststst_time, ststst_veh1_in(:,1), linewidth=2, linestyle=ls(3), color=yellow);
-end
 % saturation
 if exist('dididi_time', 'var')
-    plot([0, dididi_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
-         handlevisibility='off');
-    plot([0, dididi_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
-         handlevisibility='off');
+    plot([0, dididi_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
+    plot([0, dididi_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
 end
 hold off;
 
@@ -56,7 +48,6 @@ xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Acceleration $\ddot{x}$ [m/s$^2$]');
 ylim([-(u_sat+1), u_sat+1]);
-yticks([-5, -2, 0, 2, 5]);
 
 % ------------------------------- FOLLOWER 2 ------------------------------
 subplot(1,2,2);
@@ -65,18 +56,10 @@ if exist('dididi_time', 'var')
     plot(dididi_time, dididi_veh2_in(:,1), linewidth=2, linestyle=ls(1), color=blue);
 end
 hold on;
-if exist('difdifdif_time', 'var')
-    plot(difdifdif_time, difdifdif_veh2_in(:,1), linewidth=2, linestyle=ls(2), color=orange);
-end
-if exist('ststst_time', 'var')
-    plot(ststst_time, ststst_veh2_in(:,1), linewidth=2, linestyle=ls(3), color=yellow);
-end
 % saturation
 if exist('dididi_time', 'var')
-    plot([0, dididi_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
-         handlevisibility='off');
-    plot([0, dididi_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
-         handlevisibility='off');
+    plot([0, dididi_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
+    plot([0, dididi_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
 end
 hold off;
 
@@ -90,10 +73,8 @@ title('Follower 2');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylim([-(u_sat+1), u_sat+1]);
-yticks([-5, -2, 0, 2, 5]);
 
-lgd = legend('DI-DI-DI', 'DIF-DIF-DIF', 'ST-ST-ST', 'Saturation', ...
-             location='SouthOutside', fontsize=14, orientation='horizontal');
+lgd = legend('DI-DI-DI', 'Saturation', location='SouthOutside', fontsize=14, orientation='horizontal');
 lgd.Position = [0.35 0.05 0.3 0.05]; 
 
 if name_fig
@@ -121,18 +102,10 @@ if exist('dididi_time', 'var')
     plot(dididi_time, dididi_veh1_in(:,2), linewidth=2, linestyle=ls(1), color=blue);
 end
 hold on;
-if exist('difdifdif_time', 'var')
-    plot(difdifdif_time, difdifdif_veh1_in(:,2), linewidth=2, linestyle=ls(2), color=orange);
-end
-if exist('ststst_time', 'var')
-    plot(ststst_time, ststst_veh1_in(:,2), linewidth=2, linestyle=ls(3), color=yellow);
-end
 % saturation
 if exist('dididi_time', 'var')
-    plot([0, dididi_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
-         handlevisibility='off');
-    plot([0, dididi_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
-         handlevisibility='off');
+    plot([0, dididi_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
+    plot([0, dididi_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
 end
 hold off;
 
@@ -147,7 +120,6 @@ xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Acceleration $\ddot{y}$ [m/s$^2$]');
 ylim([-(u_sat+1), u_sat+1]);
-yticks([-5, -2, 0, 2, 5]);
 
 % ------------------------------- FOLLOWER 2 ------------------------------
 subplot(1,2,2);
@@ -156,18 +128,10 @@ if exist('dididi_time', 'var')
     plot(dididi_time, dididi_veh2_in(:,2), linewidth=2, linestyle=ls(1), color=blue);
 end
 hold on;
-if exist('difdifdif_time', 'var')
-    plot(difdifdif_time, difdifdif_veh2_in(:,2), linewidth=2, linestyle=ls(2), color=orange);
-end
-if exist('ststst_time', 'var')
-    plot(ststst_time, ststst_veh2_in(:,2), linewidth=2, linestyle=ls(3), color=yellow);
-end
 % saturation
 if exist('dididi_time', 'var')
-    plot([0, dididi_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
-         handlevisibility='off');
-    plot([0, dididi_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
-         handlevisibility='off');
+    plot([0, dididi_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
+    plot([0, dididi_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
 end
 hold off;
 
@@ -181,10 +145,8 @@ title('Follower 2');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylim([-(u_sat+1), u_sat+1]);
-yticks([-5, -2, 0, 2, 5]);
 
-lgd = legend('DI-DI-DI', 'DIF-DIF-DIF', 'ST-ST-ST', 'Saturation', ...
-             location='SouthOutside', fontsize=14, orientation='horizontal');
+lgd = legend('DI-DI-DI', 'Saturation', location='SouthOutside', fontsize=14, orientation='horizontal');
 lgd.Position = [0.35 0.05 0.3 0.05]; 
 
 if name_fig

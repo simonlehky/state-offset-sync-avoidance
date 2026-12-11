@@ -29,16 +29,6 @@ switch model
         veh1 = dididi_veh1;
         veh2 = dididi_veh2;
         model_type = 'double integrators';
-    case 'difdifdif'
-        veh0 = difdifdif_veh0;
-        veh1 = difdifdif_veh1;
-        veh2 = difdifdif_veh2;
-        model_type = 'double integrators with FOF';
-    case 'ststst'
-        veh0 = ststst_veh0;
-        veh1 = ststst_veh1;
-        veh2 = ststst_veh2;
-        model_type = 'single-track models';
 end
 
 %% PLOT FORMATION POSITION
@@ -84,7 +74,6 @@ box on;
 grid on;
 pbaspect([1 1 1]);
 
-% title('Position');
 xlabel('Position $y$ [m]');
 xlim([-45, 45]);
 ylabel('Position $x$ [m]');
@@ -96,7 +85,6 @@ hgeg(1) = plot(nan, nan, '-', color=blue, linewidth=2);
 hgeg(2) = plot(nan, nan, '-', color=orange, linewidth=2);
 hgeg(3) = plot(nan, nan, '-', color=yellow, linewidth=2);
 hold off;
-% legend('Leader', 'Follower 1', 'Follower 2', location='SouthEast', fontsize=18);
 legend(hgeg, {'{\boldmath$p$}$_0$', '{\boldmath$p$}$_1$', '{\boldmath$p$}$_2$'}, ...
        location='SouthEast', fontsize=18);
 
@@ -118,7 +106,6 @@ box on;
 grid on;
 pbaspect([1 1 1]);
 
-% title('Velocity');
 xlabel('Velocity $\dot{y}$ [m/s]');
 xlim([-7, 7]);
 ylabel('Velocity $\dot{x}$ [m/s]');
@@ -129,7 +116,6 @@ hgeg(1) = plot(nan, nan, '-', color=blue, linewidth=2);
 hgeg(2) = plot(nan, nan, '-', color=orange, linewidth=2);
 hgeg(3) = plot(nan, nan, '-', color=yellow, linewidth=2);
 hold off;
-% legend('Leader', 'Follower 1', 'Follower 2', location='SouthEast', fontsize=18);
 legend(hgeg, {'{\boldmath$v$}$_0$', '{\boldmath$v$}$_1$', '{\boldmath$v$}$_2$'}, ...
        location='SouthEast', fontsize=18);
 

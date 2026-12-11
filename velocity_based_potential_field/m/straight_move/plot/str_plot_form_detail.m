@@ -27,16 +27,6 @@ switch model
         veh1 = dididi_veh1;
         veh2 = dididi_veh2;
         model_type = 'double integrators';
-    case 'difdifdif'
-        veh0 = difdifdif_veh0;
-        veh1 = difdifdif_veh1;
-        veh2 = difdifdif_veh2;
-        model_type = 'double integrators with FOF';
-    case 'ststst'
-        veh0 = ststst_veh0;
-        veh1 = ststst_veh1;
-        veh2 = ststst_veh2;
-        model_type = 'single-track models';
 end
 
 %% PLOT FORMATION POSITION
@@ -49,22 +39,6 @@ plot(veh1(:,2), veh1(:,1), linewidth=2, linestyle=ls(1), color=orange, marker='s
     markerindices=indeces(veh1(:,1)), markersize=9, markerfacecolor='auto');
 plot(veh2(:,2), veh2(:,1), linewidth=2, linestyle=ls(1), color=yellow, marker='square', ...
     markerindices=indeces(veh2(:,1)), markersize=9, markerfacecolor='auto');
-% if scenario == 2 || scenario == 3
-%     % initial positions
-%     plot(veh0(1,2), veh0(1,1), linewidth=2, linestyle='none', marker='square', ...
-%         markersize=9, markeredgecolor=blue, markerfacecolor='#FFFFFF', handlevisibility='off');
-%     plot(veh1(1,2), veh1(1,1), linewidth=2, linestyle='none', marker='square', ...
-%         markersize=9, markeredgecolor=orange, markerfacecolor='#FFFFFF', handlevisibility='off');
-%     plot(veh2(1,2), veh2(1,1), linewidth=2, linestyle='none', marker='square', ...
-%         markersize=9, markeredgecolor=yellow, markerfacecolor='#FFFFFF', handlevisibility='off');
-%     % final position
-%     plot(veh0(end,2), veh0(end,1), linewidth=2, linestyle='none', marker='square', ...
-%         markersize=9, markeredgecolor=blue, markerfacecolor='#FFFFFF', handlevisibility='off');
-%     plot(veh1(end,2), veh1(end,1), linewidth=2, linestyle='none', marker='square', ...
-%         markersize=9, markeredgecolor=orange, markerfacecolor='#FFFFFF', handlevisibility='off');
-%     plot(veh2(end,2), veh2(end,1), linewidth=2, linestyle='none', marker='square', ...
-%         markersize=9, markeredgecolor=yellow, markerfacecolor='#FFFFFF', handlevisibility='off');
-% end
 hold off;
 
 set(gca, fontsize=14);

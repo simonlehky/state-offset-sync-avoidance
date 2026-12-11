@@ -25,16 +25,6 @@ switch model
         elps1_b = dididi_elps1_b;
         time = dididi_time;
         model_type = 'double integrators';
-    case 'difdifdif'
-        elps1_a = difdifdif_elps1_a;
-        elps1_b = difdifdif_elps1_b;
-        time = difdifdif_time;
-        model_type = 'double integrators with FOF';
-    case 'ststst'
-        elps1_a = ststst_elps1_a;
-        elps1_b = ststst_elps1_b;
-        time = ststst_time;
-        model_type = 'single-track models';
 end
 
 %% PLOT ELLIPSE COEFFICIENTS
@@ -54,7 +44,7 @@ grid on;
 title('Ellipse coefficient $a$');
 xlim([-inf, inf]);
 ylabel('Axis magnitude');
-% ylim([0.75, 2.25]);
+ylim([-inf, inf]);
 
 % ------------------------------ SEMI-AXIS B ------------------------------
 subplot(2,1,2);
@@ -70,7 +60,7 @@ title('Ellipse coefficient $b$');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Axis magnitude');
-% ylim([0.75, 2.25]);
+ylim([-inf, inf]);
 
 if name_fig
     sgtitle('\textbf{Straight move with collision avoidance: ellipse coefficients}', fontsize=18);

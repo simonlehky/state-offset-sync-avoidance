@@ -4,7 +4,7 @@ orange = '#D95319';
 yellow = '#EDB120';
 colors = {blue, orange, yellow};
 ls = {'-', ':', '--', '-.'};
-model_names = {'DI-DI-DI', 'DIF-DIF-DIF', 'ST-ST-ST'};
+model_names = {'DI-DI-DI'};
 
 min_dist = 3;
 
@@ -26,16 +26,8 @@ if exist('dididi_time', 'var')
     col(end+1) = struct('t', dididi_time, ...
         'd', vecnorm(dididi_veh1(:,1:2) - dididi_veh2(:,1:2), 2, 2), 'k', 1);
 end
-if exist('difdifdif_time', 'var')
-    col(end+1) = struct('t', difdifdif_time, ...
-        'd', vecnorm(difdifdif_veh1(:,1:2) - difdifdif_veh2(:,1:2), 2, 2), 'k', 2);
-end
-if exist('ststst_time', 'var')
-    col(end+1) = struct('t', ststst_time, ...
-        'd', vecnorm(ststst_veh1(:,1:2) - ststst_veh2(:,1:2), 2, 2), 'k', 3);
-end
 
-clear('-regexp', '^(dididi|difdifdif|ststst)_');
+clear('-regexp', '^(dididi)_');
 
 %% OBSTACLE-AVOIDANCE RUN: DISTANCES TO THE OBSTACLE CENTERS
 scenario = scenario_obs;
@@ -53,18 +45,6 @@ if exist('dididi_time', 'var')
         'd', vecnorm(dididi_veh1(:,1:2) - obstacles(1:2,1)', 2, 2), 'k', 1);
     obs2(end+1) = struct('t', dididi_time, ...
         'd', vecnorm(dididi_veh2(:,1:2) - obstacles(1:2,2)', 2, 2), 'k', 1);
-end
-if exist('difdifdif_time', 'var')
-    obs1(end+1) = struct('t', difdifdif_time, ...
-        'd', vecnorm(difdifdif_veh1(:,1:2) - obstacles(1:2,1)', 2, 2), 'k', 2);
-    obs2(end+1) = struct('t', difdifdif_time, ...
-        'd', vecnorm(difdifdif_veh2(:,1:2) - obstacles(1:2,2)', 2, 2), 'k', 2);
-end
-if exist('ststst_time', 'var')
-    obs1(end+1) = struct('t', ststst_time, ...
-        'd', vecnorm(ststst_veh1(:,1:2) - obstacles(1:2,1)', 2, 2), 'k', 3);
-    obs2(end+1) = struct('t', ststst_time, ...
-        'd', vecnorm(ststst_veh2(:,1:2) - obstacles(1:2,2)', 2, 2), 'k', 3);
 end
 
 %% LAYOUT
@@ -161,8 +141,6 @@ if save_fig
         delete(tmp);
     end
     fprintf('INFO: Figures saved.\n');
-    fprintf('INFO: subfigure widths (0.99 in total): %.3f, %.3f, %.3f\\linewidth\n', 0.99*px/sum(px));
-    fprintf('INFO: panel heights relative to the first: %.3f, %.3f, %.3f\n', py/py(1));
 end
 
 %% FUNCTIONS

@@ -10,8 +10,8 @@ scenario = 1;
 name_fig = true;
 save_fig = false;
 
-run('plot/str_plot_form');
-% run('plot/str_plot_form_ECC');
+% run('plot/str_plot_form');
+run('plot/str_plot_form_ECC');
 
 %% FORMATION IN 2D (DETAIL)
 clear; clc;
@@ -41,10 +41,10 @@ name_fig = true;
 save_fig = false;
 if coa
     % obstacle avoidance params
-    q = 2; eta = 200; rho = 7;
+    q = 2; eta = 670; rho = 7.9;
 end
 
-run('plot/str_plot_form_coa');
+run('plot/str_plot_form_coa_3d');
 
 %% POSITION IN 2D
 clear; clc;
@@ -105,7 +105,7 @@ clear; clc;
 % collision and obstacle avoidance
 coa = true;
 % 1: formation reconfig, 2: collision avoidance, 3: diamond-shape reconfig, 4: obstacle avoidance
-scenario = 3;
+scenario = 2;
 name_fig = true;
 save_fig = false;
 
@@ -145,7 +145,7 @@ model = 'dididi';
 % collision and obstacle avoidance
 coa = false;
 % 1: formation reconfig, 2: collision avoidance, 3: diamond-shape reconfig, 4: obstacle avoidance
-scenario = 3;
+scenario = 1;
 name_fig = true;
 save_fig = false;
 
@@ -212,6 +212,6 @@ clear; clc;
 % collision and obstacle avoidance
 coa = true;
 name_fig = true;
-save_fig = true;
+save_fig = false;
 
 run('plot/str_plot_compare_ECC');

@@ -27,14 +27,6 @@ subplot(3,1,1);
 if exist('dididi_time', 'var')
     plot(dididi_time, dididi_veh0(:,1), linewidth=2, linestyle=ls(1), color=blue);
 end
-hold on;
-if exist('difdifdif_time', 'var')
-    plot(difdifdif_time, difdifdif_veh0(:,1), linewidth=2, linestyle=ls(2), color=orange);
-end
-if exist('ststst_time', 'var')
-    plot(ststst_time, ststst_veh0(:,1), linewidth=2, linestyle=ls(3), color=yellow);
-end
-hold off;
 
 set(gca, fontsize=14);
 set(gcf, position=[100, 100, 1000, 600]);
@@ -45,7 +37,7 @@ pbaspect([7 1 1]);
 title('Leader');
 xlim([-inf, inf]);
 ylabel('Coordinate $x$ [m]');
-ylim([dididi_veh2(1,1)-10, dididi_veh0(end,1)+10]);
+ylim([-inf, inf]);
 
 % ------------------------------- FOLLOWER 1 ------------------------------
 subplot(3,1,2);
@@ -53,14 +45,6 @@ subplot(3,1,2);
 if exist('dididi_time', 'var')
     plot(dididi_time, dididi_veh1(:,1), linewidth=2, linestyle=ls(1), color=blue);
 end
-hold on;
-if exist('difdifdif_time', 'var')
-    plot(difdifdif_time, difdifdif_veh1(:,1), linewidth=2, linestyle=ls(2), color=orange);
-end
-if exist('ststst_time', 'var')
-    plot(ststst_time, ststst_veh1(:,1), linewidth=2, linestyle=ls(3), color=yellow);
-end
-hold off;
 
 set(gca, fontsize=14);
 set(gcf, position=[100, 100, 1000, 600]);
@@ -71,7 +55,7 @@ pbaspect([7 1 1]);
 title('Follower 1');
 xlim([-inf, inf]);
 ylabel('Coordinate $x$ [m]');
-ylim([dididi_veh2(1,1)-10, dididi_veh0(end,1)+10]);
+ylim([-inf, inf]);
 
 % ------------------------------- FOLLOWER 2 ------------------------------
 subplot(3,1,3);
@@ -79,14 +63,6 @@ subplot(3,1,3);
 if exist('dididi_time', 'var')
     plot(dididi_time, dididi_veh2(:,1), linewidth=2, linestyle=ls(1), color=blue);
 end
-hold on;
-if exist('difdifdif_time', 'var')
-    plot(difdifdif_time, difdifdif_veh2(:,1), linewidth=2, linestyle=ls(2), color=orange);
-end
-if exist('ststst_time', 'var')
-    plot(ststst_time, ststst_veh2(:,1), linewidth=2, linestyle=ls(3), color=yellow);
-end
-hold off;
 
 set(gca, fontsize=14);
 set(gcf, position=[100, 100, 1000, 600]);
@@ -98,10 +74,9 @@ title('Follower 2');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Coordinate $x$ [m]');
-ylim([dididi_veh2(1,1)-120, dididi_veh0(end,1)+10]);
+ylim([-inf, inf]);
 
-legend('DI-DI-DI', 'DIF-DIF-DIF', 'ST-ST-ST', ...
-       location='South', fontsize=14, orientation='horizontal');
+legend('DI-DI-DI', location='South', fontsize=14, orientation='horizontal');
 
 if name_fig
     sgtitle('\textbf{Straight move: coordinate $x$}', fontsize=18);
@@ -145,7 +120,7 @@ pbaspect([7 1 1]);
 title('Leader');
 xlim([-inf, inf]);
 ylabel('Coordinate $y$ [m]');
-ylim([-12, 12]);
+ylim([-inf, inf]);
 
 % ------------------------------- FOLLOWER 1 ------------------------------
 subplot(3,1,2);
@@ -171,7 +146,7 @@ pbaspect([7 1 1]);
 title('Follower 1');
 xlim([-inf, inf]);
 ylabel('Coordinate $y$ [m]');
-ylim([-12, 2]);
+ylim([-inf, inf]);
 
 % ------------------------------- FOLLOWER 2 ------------------------------
 subplot(3,1,3);
@@ -198,10 +173,9 @@ title('Follower 2');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Coordinate $y$ [m]');
-ylim([-8, 12]);
+ylim([-inf, inf]);
 
-legend('DI-DI-DI', 'DIF-DIF-DIF', 'ST-ST-ST', ...
-       location='South', fontsize=14, orientation='horizontal');
+legend('DI-DI-DI', location='South', fontsize=14, orientation='horizontal');
 
 if name_fig
     sgtitle('\textbf{Straight move: coordinate $y$}', fontsize=18);
@@ -245,7 +219,7 @@ pbaspect([7 1 1]);
 title('Leader');
 xlim([-inf, inf]);
 ylabel('Velocity $\dot{x}$ [m/s]');
-ylim([0, 20]);
+ylim([-inf, inf]);
 
 % ------------------------------- FOLLOWER 1 ------------------------------
 subplot(3,1,2);
@@ -271,7 +245,7 @@ pbaspect([7 1 1]);
 title('Follower 1');
 xlim([-inf, inf]);
 ylabel('Velocity $\dot{x}$ [m/s]');
-ylim([0, 20]);
+ylim([-inf, inf]);
 
 % ------------------------------- FOLLOWER 2 ------------------------------
 subplot(3,1,3);
@@ -298,10 +272,9 @@ title('Follower 2');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Velocity $\dot{x}$ [m/s]');
-ylim([-10, 20]);
+ylim([-inf, inf]);
 
-legend('DI-DI-DI', 'DIF-DIF-DIF', 'ST-ST-ST', ...
-       location='South', fontsize=14, orientation='horizontal');
+legend('DI-DI-DI', location='South', fontsize=14, orientation='horizontal');
 
 if name_fig
     sgtitle('\textbf{Straight move: velocity $\dot{x}$}', fontsize=18);
@@ -345,7 +318,7 @@ pbaspect([7 1 1]);
 title('Leader');
 xlim([-inf, inf]);
 ylabel('Velocity $\dot{y}$ [m/s]');
-ylim([-6, 6]);
+ylim([-inf, inf]);
 
 % ------------------------------- FOLLOWER 1 ------------------------------
 subplot(3,1,2);
@@ -371,7 +344,7 @@ pbaspect([7 1 1]);
 title('Follower 1');
 xlim([-inf, inf]);
 ylabel('Velocity $\dot{y}$ [m/s]');
-ylim([-6, 6]);
+ylim([-inf, inf]);
 
 % ------------------------------- FOLLOWER 2 ------------------------------
 subplot(3,1,3);
@@ -398,10 +371,9 @@ title('Follower 2');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Velocity $\dot{y}$ [m/s]');
-ylim([-9, 6]);
+ylim([-inf, inf]);
 
-legend('DI-DI-DI', 'DIF-DIF-DIF', 'ST-ST-ST', ...
-       location='South', fontsize=14, orientation='horizontal');
+legend('DI-DI-DI', location='South', fontsize=14, orientation='horizontal');
 
 if name_fig
     sgtitle('\textbf{Straight move: velocity $\dot{y}$}', fontsize=18);

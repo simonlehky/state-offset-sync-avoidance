@@ -10,8 +10,8 @@ veh2.model = 'di';
 veh_models = {veh0.model, veh1.model, veh2.model};
 
 % choose scenario 
-scenario = 1;     % formation reconfiguration
-% scenario = 2;     % switch positions with collision avoidance
+% scenario = 1;     % formation reconfiguration
+scenario = 2;     % switch positions with collision avoidance
 % scenario = 3;     % switch positions with diamond-shape reconfiguration
 % scenario = 4;     % obstacle avoidance
 

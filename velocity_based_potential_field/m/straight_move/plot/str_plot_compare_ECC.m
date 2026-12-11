@@ -8,10 +8,10 @@ font_size = 17;
 show_leader = false;
 
 % distance- and velocity-dependent potentials
-file_col_new = fullfile('..', 'mat', 'form2_new.mat');
-file_col_old = fullfile('..', 'mat', 'form2_old.mat');
-file_obs_new = fullfile('..', 'mat', 'form4_new.mat');
-file_obs_old = fullfile('..', 'mat', 'form4_old.mat');
+file_col_new = fullfile('..', 'mat', 'form2_dididi_coa.mat');
+file_col_old = fullfile('..', 'mat', 'form2_dididi_coa_dist_only.mat');
+file_obs_new = fullfile('..', 'mat', 'form4_dididi_coa.mat');
+file_obs_old = fullfile('..', 'mat', 'form4_dididi_coa_dist_only.mat');
 align_old = true;   % true only if the old runs use another timing/obstacles
 
 % obstacles
@@ -44,7 +44,7 @@ if align_old
     end
     dx(2) = obs_new(1,1) - obs_old(1,1);
     dx(3) = obs_new(1,2) - obs_old(1,2);
-    fprintf('INFO: old paths shifted along x by %.1f m (a), %.1f m (b), %.1f m (c).\n', dx);
+    fprintf('INFO: Old paths shifted along x by %.1f m (a), %.1f m (b), %.1f m (c).\n', dx);
 end
 
 %% LAYOUT
@@ -126,8 +126,6 @@ if save_fig
         delete(tmp);
     end
     fprintf('INFO: Figures saved.\n');
-    fprintf('INFO: subfigure widths (0.9816 in total): %.4f, %.4f, %.4f\\linewidth\n', 0.9816*px/sum(px));
-    fprintf('INFO: panel heights relative to the first: %.3f, %.3f, %.3f\n', py/py(1));
 end
 
 %% FUNCTIONS

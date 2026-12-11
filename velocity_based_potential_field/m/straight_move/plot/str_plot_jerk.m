@@ -29,18 +29,6 @@ if exist('dididi_time', 'var')
     dididi_veh2_jerk = derivative_signal(dididi_time, dididi_veh2_in, ...
             use_filter_for_derivative, filter_window);
 end
-if exist('difdifdif_time', 'var')
-    difdifdif_veh1_jerk = derivative_signal(difdifdif_time, difdifdif_veh1_in, ...
-                use_filter_for_derivative, filter_window);
-    difdifdif_veh2_jerk = derivative_signal(difdifdif_time, difdifdif_veh2_in, ...
-            use_filter_for_derivative, filter_window);
-end
-if exist('ststst_time', 'var')
-    ststst_veh1_jerk = derivative_signal(ststst_time, ststst_veh1_in, ...
-                use_filter_for_derivative, filter_window);
-    ststst_veh2_jerk = derivative_signal(ststst_time, ststst_veh2_in, ...
-            use_filter_for_derivative, filter_window);
-end
 
 %% PLOT ACCELERATION INPUT DDX
 figure;
@@ -51,14 +39,6 @@ subplot(1,2,1);
 if exist('dididi_time', 'var')
     plot(dididi_time, dididi_veh1_jerk(:,1), linewidth=2, linestyle=ls(1), color=blue);
 end
-hold on;
-if exist('difdifdif_time', 'var')
-    plot(difdifdif_time, difdifdif_veh1_jerk(:,1), linewidth=2, linestyle=ls(2), color=orange);
-end
-if exist('ststst_time', 'var')
-    plot(ststst_time, ststst_veh1_jerk(:,1), linewidth=2, linestyle=ls(3), color=yellow);
-end
-hold off;
 
 set(gca, fontsize=14);
 set(gcf, position=[100, 100, 1000, 600]);
@@ -78,14 +58,6 @@ subplot(1,2,2);
 if exist('dididi_time', 'var')
     plot(dididi_time, dididi_veh2_jerk(:,1), linewidth=2, linestyle=ls(1), color=blue);
 end
-hold on;
-if exist('difdifdif_time', 'var')
-    plot(difdifdif_time, difdifdif_veh2_jerk(:,1), linewidth=2, linestyle=ls(2), color=orange);
-end
-if exist('ststst_time', 'var')
-    plot(ststst_time, ststst_veh2_jerk(:,1), linewidth=2, linestyle=ls(3), color=yellow);
-end
-hold off;
 
 set(gca, fontsize=14);
 set(gcf, position=[100, 100, 1000, 600]);
@@ -98,8 +70,7 @@ xlabel('Time [s]');
 xlim([-inf, inf]);
 ylim([-inf, inf]);
 
-lgd = legend('DI-DI-DI', 'DIF-DIF-DIF', 'ST-ST-ST', ...
-             location='SouthOutside', fontsize=14, orientation='horizontal');
+lgd = legend('DI-DI-DI', location='SouthOutside', fontsize=14, orientation='horizontal');
 lgd.Position = [0.35 0.05 0.3 0.05]; 
 
 if name_fig
@@ -126,14 +97,6 @@ subplot(1,2,1);
 if exist('dididi_time', 'var')
     plot(dididi_time, dididi_veh1_jerk(:,2), linewidth=2, linestyle=ls(1), color=blue);
 end
-hold on;
-if exist('difdifdif_time', 'var')
-    plot(difdifdif_time, difdifdif_veh1_jerk(:,2), linewidth=2, linestyle=ls(2), color=orange);
-end
-if exist('ststst_time', 'var')
-    plot(ststst_time, ststst_veh1_jerk(:,2), linewidth=2, linestyle=ls(3), color=yellow);
-end
-hold off;
 
 set(gca, fontsize=14);
 set(gcf, position=[100, 100, 1000, 600]);
@@ -153,14 +116,6 @@ subplot(1,2,2);
 if exist('dididi_time', 'var')
     plot(dididi_time, dididi_veh2_jerk(:,2), linewidth=2, linestyle=ls(1), color=blue);
 end
-hold on;
-if exist('difdifdif_time', 'var')
-    plot(difdifdif_time, difdifdif_veh2_jerk(:,2), linewidth=2, linestyle=ls(2), color=orange);
-end
-if exist('ststst_time', 'var')
-    plot(ststst_time, ststst_veh2_jerk(:,2), linewidth=2, linestyle=ls(3), color=yellow);
-end
-hold off;
 
 set(gca, fontsize=14);
 set(gcf, position=[100, 100, 1000, 600]);
@@ -173,8 +128,7 @@ xlabel('Time [s]');
 xlim([-inf, inf]);
 ylim([-inf, inf]);
 
-lgd = legend('DI-DI-DI', 'DIF-DIF-DIF', 'ST-ST-ST', ...
-             location='SouthOutside', fontsize=14, orientation='horizontal');
+lgd = legend('DI-DI-DI', location='SouthOutside', fontsize=14, orientation='horizontal');
 lgd.Position = [0.35 0.05 0.3 0.05]; 
 
 if name_fig

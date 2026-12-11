@@ -8,7 +8,11 @@ if ~bdIsLoaded('lib_vehicle_dyn')
 end
 
 %% INITIALIZATION
-max_time = 18;
+if scenario == 2
+    max_time = 12;
+else 
+    max_time = 18;
+end
 max_pos = [max_time*dx; 0];
 
 f = 50;     % [Hz]

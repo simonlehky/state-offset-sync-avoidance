@@ -28,16 +28,6 @@ if exist('dididi_time', 'var')
     dididi_veh2_veh1_coa = vecnorm(dididi_veh2(:,1:2) - dididi_veh1(:,1:2), 2, 2);
     all_dist = [all_dist, dididi_veh1_veh2_coa];
 end
-if exist('difdifdif_time', 'var')
-    difdifdif_veh1_veh2_coa = vecnorm(difdifdif_veh1(:,1:2) - difdifdif_veh2(:,1:2), 2, 2);
-    difdifdif_veh2_veh1_coa = vecnorm(difdifdif_veh2(:,1:2) - difdifdif_veh1(:,1:2), 2, 2);
-    all_dist = [all_dist, difdifdif_veh1_veh2_coa];
-end
-if exist('ststst_time', 'var')
-    ststst_veh1_veh2_coa = vecnorm(ststst_veh1(:,1:2) - ststst_veh2(:,1:2), 2, 2);
-    ststst_veh2_veh1_coa = vecnorm(ststst_veh2(:,1:2) - ststst_veh1(:,1:2), 2, 2);
-    all_dist = [all_dist, ststst_veh1_veh2_coa];
-end
 
 %% CHECK SAFETY STATUS
 status_color_veh1_veh2 = get_status_color(all_dist, min_dist);
@@ -52,17 +42,8 @@ if exist('dididi_time', 'var')
     plot(dididi_time, dididi_veh1_veh2_coa, linewidth=2, linestyle=ls(1), color=blue);
 end
 hold on;
-if exist('difdifdif_time', 'var')
-    plot(difdifdif_time, difdifdif_veh1_veh2_coa, linewidth=2, linestyle=ls(2), color=orange);
-end
-if exist('ststst_time', 'var')
-    plot(ststst_time, ststst_veh1_veh2_coa, linewidth=2, linestyle=ls(3), color=yellow);
-end
 yline(min_dist, linewidth=2, linestyle=ls(1), color='black', label='$R$', labelhorizontalalignment='left', ...
       labelverticalalignment='top', fontsize=14, handlevisibility='off', interpreter='latex');
-% plot min distance status
-plot(ax1, 18.5, 14, 'o', markersize=15, markerfacecolor=status_color_veh1_veh2, ...
-     markeredgecolor=status_color_veh1_veh2, handlevisibility='off');
 hold off;
 
 set(gca, fontsize=14);
@@ -73,10 +54,20 @@ pbaspect([1 1 1]);
 
 title('Follower 1 -- Follower 2');
 xlabel('Time [s]');
-xlim([-inf, inf]);
+xlim([min(dididi_time), max(dididi_time)]);
 ylabel('Distance $r$ [m]');
 ylim([0, 15]);
 yticks([0, 3, 5, 10, 15]);
+
+% plot min distance status (upper right corner of the axes)
+xl = xlim(ax1);                 % actual limits (the -inf is already resolved here)
+yl = ylim(ax1);
+inset = 0.07;                   % distance from the corner as a fraction of the axis range
+hold(ax1, 'on');
+plot(ax1, xl(2) - inset*diff(xl), yl(2) - inset*diff(yl), 'o', markersize=15, ...
+     markerfacecolor=status_color_veh1_veh2, markeredgecolor=status_color_veh1_veh2, ...
+     handlevisibility='off');
+hold(ax1, 'off');
 
 % ------------------------------ FOLLOWER 2 -------------------------------
 ax2 = subplot(1,2,2);
@@ -86,8 +77,7 @@ pos = get(ax1, 'position')';
 pos(1) = 0.5 - pos(3)/2;
 set(ax1, position=pos);
 
-lgd = legend('DI-DI-DI', 'DIF-DIF-DIF', 'ST-ST-ST', location='SouthOutside', ...
-             fontsize=14, orientation='horizontal');
+lgd = legend('DI-DI-DI', location='SouthOutside', fontsize=14, orientation='horizontal');
 lgd.Position = [0.35 0.05 0.3 0.05]; 
 
 if name_fig

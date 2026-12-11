@@ -25,16 +25,6 @@ switch model
         offset12_ref = dididi_offset12_ref;
         time = dididi_time;
         model_type = 'DI models';
-    case 'difdifdif'
-        offset01_ref = difdifdif_offset01_ref;
-        offset12_ref = difdifdif_offset12_ref;
-        time = difdifdif_time;
-        model_type = 'DI-FOF models';
-    case 'ststst'
-        offset01_ref = ststst_offset01_ref;
-        offset12_ref = ststst_offset12_ref;
-        time = ststst_time;
-        model_type = 'ST models';
 end
 
 %% COMPUTE DIFF AND DDIFF OF OFFSET CHANGE
@@ -65,11 +55,7 @@ title('Leader -- Follower 1');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Coordinate $x$');
-if strcmp(model, 'st')
-    ylim([-0.0017, 0.0017]);
-else
-    ylim([-0.17, 0.17]);
-end
+ylim([-inf, inf]);
 
 % ------------------------------- OFFSET12 --------------------------------
 subplot(1,2,2);
@@ -88,11 +74,7 @@ pbaspect([1 1 1]);
 title('Follower 1 -- Follower 2');
 xlabel('Time [s]');
 xlim([-inf, inf]);
-if strcmp(model, 'st')
-    ylim([-0.0017, 0.0017]);
-else
-    ylim([-0.17, 0.17]);
-end
+ylim([-inf, inf]);
 
 lgd = legend('First derivative', 'Second derivative', ...
              location='SouthOutside', fontsize=14, orientation='horizontal');
@@ -136,11 +118,7 @@ title('Leader -- Follower 1');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Coordinate $y$');
-if strcmp(model, 'st')
-    ylim([-0.0017, 0.0017]);
-else
-    ylim([-0.17, 0.17]);
-end
+ylim([-inf, inf]);
 
 % ------------------------------- OFFSET12 --------------------------------
 subplot(1,2,2);
@@ -159,11 +137,7 @@ pbaspect([1 1 1]);
 title('Follower 1 -- Follower 2');
 xlabel('Time [s]');
 xlim([-inf, inf]);
-if strcmp(model, 'st')
-    ylim([-0.0017, 0.0017]);
-else
-    ylim([-0.17, 0.17]);
-end
+ylim([-inf, inf]);
 
 lgd = legend('First derivative', 'Second derivative', ...
              location='SouthOutside', fontsize=14, orientation='horizontal');
