@@ -105,7 +105,7 @@ if save_fig
     h = gcf;
     set(h, paperpositionmode='auto');
     set(h, paperorientation='landscape');
-    output_folder = '../../../fig/straight_mode/';
+    output_folder = '../../../fig/straight_move/';
     filename = strcat(output_folder, sprintf('str_form%s_safety_dist_obs_f1.pdf', string(scenario)));
     print(gcf, '-dpdf', filename);
     fprintf('INFO: Figure saved.\n');
@@ -174,7 +174,7 @@ if save_fig
     h = gcf;
     set(h, paperpositionmode='auto');
     set(h, paperorientation='landscape');
-    output_folder = '../../../fig/straight_mode/';
+    output_folder = '../../../fig/straight_move/';
     filename = strcat(output_folder, sprintf('str_form%s_safety_dist_obs_f2.pdf', string(scenario)));
     print(gcf, '-dpdf', filename);
     fprintf('INFO: Figure saved.\n');
