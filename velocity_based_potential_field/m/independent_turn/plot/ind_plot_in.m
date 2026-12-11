@@ -48,7 +48,6 @@ xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Acceleration $\ddot{x}$ [m/s$^2$]');
 ylim([-(u_sat+1), u_sat+1]);
-yticks([-5, -2, 0, 2, 5]);
 
 % ------------------------------- FOLLOWER 2 ------------------------------
 subplot(1,2,2);
@@ -74,9 +73,8 @@ title('Follower 2');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylim([-(u_sat+1), u_sat+1]);
-yticks([-5, -2, 0, 2, 5]);
 
-lgd = legend('HO-HO-HO', location='SouthOutside', fontsize=14, orientation='horizontal');
+lgd = legend('HO-HO-HO', 'Saturation', location='SouthOutside', fontsize=14, orientation='horizontal');
 lgd.Position = [0.35 0.05 0.3 0.05]; 
 
 if name_fig
@@ -122,7 +120,6 @@ xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Acceleration $\ddot{y}$ [m/s$^2$]');
 ylim([-(u_sat+1), u_sat+1]);
-yticks([-5, -2, 0, 2, 5]);
 
 % ------------------------------- FOLLOWER 2 ------------------------------
 subplot(1,2,2);
@@ -148,9 +145,8 @@ title('Follower 2');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylim([-(u_sat+1), u_sat+1]);
-yticks([-5, -2, 0, 2, 5]);
 
-lgd = legend('HO-HO-HO', location='SouthOutside', fontsize=14, orientation='horizontal');
+lgd = legend('HO-HO-HO', 'Saturation', location='SouthOutside', fontsize=14, orientation='horizontal');
 lgd.Position = [0.35 0.05 0.3 0.05]; 
 
 if name_fig

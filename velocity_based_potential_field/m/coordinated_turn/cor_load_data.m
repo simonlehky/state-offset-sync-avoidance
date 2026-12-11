@@ -21,7 +21,7 @@ if exist(filename, 'file')
     hohoho_veh0_in_ctrl = out.form_in_ctrl.signals.values(:,1:3);
     hohoho_veh1_in_ctrl = out.form_in_ctrl.signals.values(:,4:6);
     hohoho_veh2_in_ctrl = out.form_in_ctrl.signals.values(:,7:9);
-    hohoho_offset0_ref = out.offset.signals.values(:,1:6);
+    hohoho_offset0_ref = out.offsets.signals.values(:,1:6);
     hohoho_offset1_ref = out.offsets.signals.values(:,7:12);
     hohoho_offset2_ref = out.offsets.signals.values(:,13:18);
     hohoho_veh1_coa_in = out.coa_in.signals.values(:,1:3);

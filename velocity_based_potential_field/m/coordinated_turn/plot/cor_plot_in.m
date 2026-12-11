@@ -74,7 +74,7 @@ xlabel('Time [s]');
 xlim([-inf, inf]);
 ylim([-(u_sat+1), u_sat+1]);
 
-lgd = legend('HO-HO-HO', location='SouthOutside', fontsize=14, orientation='horizontal');
+lgd = legend('HO-HO-HO', 'Saturation', location='SouthOutside', fontsize=14, orientation='horizontal');
 lgd.Position = [0.35 0.05 0.3 0.05]; 
 
 if name_fig
@@ -146,7 +146,7 @@ xlabel('Time [s]');
 xlim([-inf, inf]);
 ylim([-(u_sat+1), u_sat+1]);
 
-lgd = legend('HO-HO-HO', location='SouthOutside', fontsize=14, orientation='horizontal');
+lgd = legend('HO-HO-HO', 'Saturation', location='SouthOutside', fontsize=14, orientation='horizontal');
 lgd.Position = [0.35 0.05 0.3 0.05]; 
 
 if name_fig

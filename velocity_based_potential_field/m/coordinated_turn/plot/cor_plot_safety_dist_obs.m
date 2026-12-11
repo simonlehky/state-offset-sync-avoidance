@@ -124,7 +124,7 @@ figure;
 subplot(1,3,1);
 
 if exist('hohoho_time', 'var')
-    plot(hohoho_time, hohoho_veh2_obs1, linewidth=2, linestyle=ls(1), color=orange);
+    plot(hohoho_time, hohoho_veh2_obs1, linewidth=2, linestyle=ls(1), color=blue);
 end
 
 yline(obstacles(3,1), linewidth=2, linestyle='-', color='k', label='$R$', labelhorizontalalignment='left', ...
@@ -146,7 +146,7 @@ ylim([0, 10*obstacles(3,1)]);
 subplot(1,3,2);
 
 if exist('hohoho_time', 'var')
-    plot(hohoho_time, hohoho_veh2_obs2, linewidth=2, linestyle=ls(1), color=orange);
+    plot(hohoho_time, hohoho_veh2_obs2, linewidth=2, linestyle=ls(1), color=blue);
 end
 
 yline(obstacles(3,1), linewidth=2, linestyle='-', color='k', label='$R$', labelhorizontalalignment='left', ...
@@ -167,7 +167,7 @@ ylim([0, 10*obstacles(3,2)]);
 subplot(1,3,3);
 
 if exist('hohoho_time', 'var')
-    plot(hohoho_time, hohoho_veh2_obs3, linewidth=2, linestyle=ls(1), color=orange);
+    plot(hohoho_time, hohoho_veh2_obs3, linewidth=2, linestyle=ls(1), color=blue);
 end
 
 yline(obstacles(3,1), linewidth=2, linestyle='-', color='k', label='$R$', labelhorizontalalignment='left', ...

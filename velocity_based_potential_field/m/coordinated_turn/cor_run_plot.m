@@ -21,7 +21,7 @@ model = 'hohoho';
 % collision and obstacle avoidance
 coa = true;
 % 1: coordinated turn, 2: obstacle avoidance
-scenario = 1;
+scenario = 2;
 name_fig = true;
 save_fig = false;
 if coa
@@ -88,9 +88,9 @@ clear; clc;
 % COMPARE VEHICLE MODELS
 
 % collision and obstacle avoidance
-coa = false;
+coa = true;
 % 1: coordinated turn, 2: obstacle avoidance
-scenario = 1;
+scenario = 2;
 name_fig = true;
 save_fig = false;
 
@@ -103,7 +103,7 @@ clear; clc;
 % collision and obstacle avoidance
 coa = true;
 % 1: coordinated turn, 2: obstacle avoidance
-scenario = 1;
+scenario = 2;
 name_fig = true;
 save_fig = false;
 
@@ -127,9 +127,9 @@ clear; clc;
 % COMPARE VEHICLE MODELS
 
 % collision and obstacle avoidance
-coa = false;
+coa = true;
 % 1: coordinated turn, 2: obstacle avoidance
-scenario = 1;
+scenario = 2;
 name_fig = true;
 save_fig = false;
 
@@ -142,7 +142,7 @@ clear; clc;
 % collision and obstacle avoidance
 coa = true;
 % 1: coordinated turn, 2: obstacle avoidance
-scenario = 1;
+scenario = 2;
 name_fig = true;
 save_fig = false;
 

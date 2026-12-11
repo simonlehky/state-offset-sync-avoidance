@@ -16,17 +16,17 @@ Ts = 1/f;
 
 %% VEHICLES PARAMS
 % leader
-veh0.omega = 0.2;   % angular velocity
+veh0.omega = 0.4;   % angular velocity
 veh0.u_sat = 5;     % maximum acceleration [m/s^2]
 veh0.tau_x = 0.0370; veh0.tau_y = 0.0268; veh0.tau_yaw = 0; % first-order filter
 
 % follower 1
-veh1.omega = 0.2;   % angular velocity
+veh1.omega = 0.4;   % angular velocity
 veh1.u_sat = 5;     % maximum acceleration [m/s^2]
 veh1.tau_x = 0.0370; veh1.tau_y = 0.0268; veh1.tau_yaw = 0; % first-order filter
 
 % follower 2
-veh2.omega = 0.2;   % angular velocity
+veh2.omega = 0.4;   % angular velocity
 veh2.u_sat = 5;     % maximum acceleration [m/s^2]
 veh2.tau_x = 0.0370; veh2.tau_y = 0.0268; veh2.tau_yaw = 0; % first-order filter
 

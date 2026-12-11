@@ -31,10 +31,12 @@ if exist('hohoho_time', 'var')
 end
 hold on;
 % saturation
-if exist('hohoho_time', 'var')
-    plot([0, hohoho_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
-    plot([0, hohoho_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
-end
+% if exist('hohoho_time', 'var')
+%     plot([0, hohoho_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
+%          handlevisibility='off');
+%     plot([0, hohoho_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
+%          handlevisibility='off');
+% end
 hold off;
 
 set(gca, fontsize=14);
@@ -47,8 +49,7 @@ title('Follower 1');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Acceleration $\ddot{x}$ [m/s$^2$]');
-ylim([-(u_sat+1), u_sat+1]);
-yticks([-5, -2, 0, 2, 5]);
+ylim([-inf, inf]);
 
 % ------------------------------- FOLLOWER 2 ------------------------------
 subplot(1,2,2);
@@ -58,10 +59,12 @@ if exist('hohoho_time', 'var')
 end
 hold on;
 % saturation
-if exist('hohoho_time', 'var')
-    plot([0, hohoho_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
-    plot([0, hohoho_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
-end
+% if exist('hohoho_time', 'var')
+%     plot([0, hohoho_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
+%          handlevisibility='off');
+%     plot([0, hohoho_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
+%          handlevisibility='off');
+% end
 hold off;
 
 set(gca, fontsize=14);
@@ -73,8 +76,7 @@ pbaspect([1 1 1]);
 title('Follower 2');
 xlabel('Time [s]');
 xlim([-inf, inf]);
-ylim([-(u_sat+1), u_sat+1]);
-yticks([-5, -2, 0, 2, 5]);
+ylim([-inf, inf]);
 
 lgd = legend('HO-HO-HO', location='SouthOutside', fontsize=14, orientation='horizontal');
 lgd.Position = [0.35 0.05 0.3 0.05]; 
@@ -105,10 +107,12 @@ if exist('hohoho_time', 'var')
 end
 hold on;
 % saturation
-if exist('hohoho_time', 'var')
-    plot([0, hohoho_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
-    plot([0, hohoho_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
-end
+% if exist('hohoho_time', 'var')
+%     plot([0, hohoho_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
+%          handlevisibility='off');
+%     plot([0, hohoho_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
+%          handlevisibility='off');
+% end
 hold off;
 
 set(gca, fontsize=14);
@@ -121,8 +125,7 @@ title('Follower 1');
 xlabel('Time [s]');
 xlim([-inf, inf]);
 ylabel('Acceleration $\ddot{y}$ [m/s$^2$]');
-ylim([-(u_sat+1), u_sat+1]);
-yticks([-5, -2, 0, 2, 5]);
+ylim([-inf, inf]);
 
 % ------------------------------- FOLLOWER 2 ------------------------------
 subplot(1,2,2);
@@ -132,10 +135,12 @@ if exist('hohoho_time', 'var')
 end
 hold on;
 % saturation
-if exist('hohoho_time', 'var')
-    plot([0, hohoho_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
-    plot([0, hohoho_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black');
-end
+% if exist('hohoho_time', 'var')
+%     plot([0, hohoho_time(end)], [u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
+%          handlevisibility='off');
+%     plot([0, hohoho_time(end)], -[u_sat, u_sat], linewidth=1, linestyle=ls(3), color='black', ...
+%          handlevisibility='off');
+% end
 hold off;
 
 set(gca, fontsize=14);
@@ -147,8 +152,7 @@ pbaspect([1 1 1]);
 title('Follower 2');
 xlabel('Time [s]');
 xlim([-inf, inf]);
-ylim([-(u_sat+1), u_sat+1]);
-yticks([-5, -2, 0, 2, 5]);
+ylim([-inf, inf]);
 
 lgd = legend('HO-HO-HO', location='SouthOutside', fontsize=14, orientation='horizontal');
 lgd.Position = [0.35 0.05 0.3 0.05]; 
