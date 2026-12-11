@@ -31,6 +31,6 @@ str_run_visu   % animate the formation
 
 The parameters of the potential field are set for each scenario in `str_run_sim.m`. Figures are saved to `fig/`, videos to `videos/` in the repository root.
 
-Fig. 5 of the paper uses the runs of scenarios 2 and 3, copied to `../velocity_based_potential_field/m/straight_move/mat/` as `form2_dididi_coa_dist_only.mat` and `form4_dididi_coa_dist_only.mat`. After simulating them again, copy them there once more.
+The runs of scenarios 2 and 3 are the dashed paths in Fig. 5 of the paper.
 
 For the citation and the license, see the [main README](../README.md).
