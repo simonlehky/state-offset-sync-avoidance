@@ -1,8 +1,10 @@
 # State Offset Synchronization with Collision and Obstacle Avoidance
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23990691.svg)](https://doi.org/10.5281/zenodo.23990691)
+
 This repository contains MATLAB/Simulink code for time-varying formations of planar vehicles. The formation is controlled by state offset synchronization, and a velocity-dependent potential field steers the vehicles around each other and around static obstacles. For comparison, the same formation is also simulated with a classical distance-only potential field.
 
-The code accompanies the paper *State Offset Synchronization with Velocity-Dependent Potentials for Collision-Aware Time-Varying Formations*, submitted to the 2027 European Control Conference (ECC).
+The code accompanies the paper *State Offset Synchronization with Velocity-Dependent Potentials for Collision-Aware Time-Varying Formations*, submitted to the 2027 European Control Conference (ECC). The preprint is available on [Zenodo](https://doi.org/10.5281/zenodo.23990691).
 
 **Authors:**\
 Šimon Lehký, *Czech Technical University in Prague, Czech Republic*\
@@ -45,14 +47,15 @@ The runs shown in the paper are already saved in the `mat/` folders, so the figu
 
 If you use this code, please cite the paper
 
-Š. Lehký, K. Hengster-Movrić and T. Haniš, "State Offset Synchronization with Velocity-Dependent Potentials for Collision-Aware Time-Varying Formations," submitted to the 2027 European Control Conference (ECC), 2026.
+Š. Lehký, K. Hengster-Movrić and T. Haniš, "State Offset Synchronization with Velocity-Dependent Potentials for Collision-Aware Time-Varying Formations," submitted to the 2027 European Control Conference (ECC), 2026. Preprint: https://doi.org/10.5281/zenodo.23990691
 
 ```bibtex
 @unpublished{lehky2026state,
   author = {Lehk{\'y}, {\v{S}}imon and Hengster-Movri{\'c}, Kristian and Hani{\v{s}}, Tom{\'a}{\v{s}}},
   title  = {State Offset Synchronization with Velocity-Dependent Potentials for Collision-Aware Time-Varying Formations},
-  note   = {Submitted to the 2027 European Control Conference (ECC)},
-  year   = {2026}
+  note   = {Submitted to the 2027 European Control Conference (ECC); preprint on Zenodo},
+  year   = {2026},
+  doi    = {10.5281/zenodo.23990691}
 }
 ```
 

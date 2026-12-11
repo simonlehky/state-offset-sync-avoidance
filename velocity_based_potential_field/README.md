@@ -1,6 +1,6 @@
 # Velocity-Dependent Potential Field
 
-This folder contains the simulations of the paper. A virtual leader and two followers form a time-varying formation under state offset synchronization, and a velocity-dependent potential field handles collision and obstacle avoidance. The safety region of each pair of agents is an ellipse aligned with their relative velocity and stretched by their closing speed. The repulsion acts only while the agents approach each other, and its lateral component resolves head-on encounters.
+This folder contains the simulations of the paper ([preprint](https://doi.org/10.5281/zenodo.23990691)). A virtual leader and two followers form a time-varying formation under state offset synchronization, and a velocity-dependent potential field handles collision and obstacle avoidance. The safety region of each pair of agents is an ellipse aligned with their relative velocity and stretched by their closing speed. The repulsion acts only while the agents approach each other, and its lateral component resolves head-on encounters.
 
 <p align="center">
   <img src="fig/preview/str_form2_dididi_detail_coa.png" width="49%" alt="Follower exchange with collision avoidance">

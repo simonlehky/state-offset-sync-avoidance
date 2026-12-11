@@ -1,6 +1,6 @@
 # Distance-Only Potential Field
 
-This folder contains the baseline for the comparison in the paper: the straight-move formation of double integrators with collision and obstacle avoidance by a classical distance-only potential field, from Chapter 9 of the master's thesis [Distributed Output Synchronization Control of UGV Formations](https://hdl.handle.net/10467/178440). The repulsion depends only on the distance between the agents, so it also acts on agents that move apart or side by side, and it pushes only along the line between them. In the head-on follower exchange, a small input noise lets the followers pass each other.
+This folder contains the baseline for the comparison in the paper ([preprint](https://doi.org/10.5281/zenodo.23990691)): the straight-move formation of double integrators with collision and obstacle avoidance by a classical distance-only potential field, from Chapter 9 of the master's thesis [Distributed Output Synchronization Control of UGV Formations](https://hdl.handle.net/10467/178440). The repulsion depends only on the distance between the agents, so it also acts on agents that move apart or side by side, and it pushes only along the line between them. In the head-on follower exchange, a small input noise lets the followers pass each other.
 
 <p align="center">
   <img src="fig/preview/form2_str_form_iii_coa_2d.png" width="56%" alt="Follower exchange with the distance-only potential field">
